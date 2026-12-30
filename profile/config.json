@@ -1,0 +1,89 @@
+{
+  "username": "rajans01github",
+  "name": "RAJAN",
+  "fullName": "Rajan Pandey",
+  "role": "Full stack developer building with React, Node.js and Java",
+  "location": "Chandigarh, India",
+  "photo": {
+    "file": "avatar.jpg",
+    "crop": { "x": 99, "y": 31, "size": 255 },
+    "dropGreen": true,
+    "outline": [
+      [152,112],[140,103],[134,92],[136,76],[150,60],[168,50],[190,42],[215,37],[240,37],[262,43],[280,53],[294,67],
+      [302,83],[309,97],[306,120],[303,145],[296,165],[287,182],[282,192],[277,203],[276,232],[281,243],[290,259],
+      [305,266],[325,280],[340,290],[95,290],[95,274],[115,266],[155,255],[155,246],[153,238],[152,228],[149,219],
+      [151,208],[145,200],[144,190],[149,182],[155,170],[153,162],[147,155],[150,145],[152,130],[154,118]
+    ]
+  },
+  "about": [
+    { "message": "Build Expo Lead Collector: speech in, leads out", "date": "Aug 2026" },
+    { "message": "Solve LeetCode and GFG problems in Java, synced to GitHub", "date": "Jul 2026" },
+    { "message": "Ship ChatterBox, a real-time chat app on Socket.IO", "date": "Jul 2026" },
+    { "message": "Publish my first portfolio site", "date": "Sep 2024" },
+    { "message": "Join GitHub", "date": "Aug 2022" }
+  ],
+  "stack": [
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "Spring Boot", "icon": "springboot" },
+    { "name": "Three.js", "icon": "threedotjs" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Socket.IO", "icon": "socketdotio" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "AWS", "icon": "aws" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    {
+      "name": "Expo-Lead-Collector",
+      "url": "https://github.com/rajans01github/Expo-Lead-Collector",
+      "description": "Tap the mic, talk to a visitor, and Gemini turns the conversation into a structured lead.",
+      "language": "JavaScript",
+      "tags": ["React", "Express", "Gemini"]
+    },
+    {
+      "name": "chat-app",
+      "url": "https://github.com/rajans01github/chat-app",
+      "description": "ChatterBox: real-time chat with online users, typing indicators and saved history.",
+      "language": "JavaScript",
+      "tags": ["Socket.IO", "React", "SQLite"]
+    },
+    {
+      "name": "JOB-PORTAL",
+      "url": "https://github.com/rajans01github/JOB-PORTAL",
+      "description": "A job portal front end with job search, categories and company listings.",
+      "language": "TypeScript",
+      "tags": ["React", "Mantine", "Tailwind"]
+    },
+    {
+      "name": "3D_PORTFOLIO",
+      "url": "https://github.com/rajans01github/3D_PORTFOLIO",
+      "description": "My portfolio site with interactive 3D scenes, running in the browser.",
+      "language": "JavaScript",
+      "tags": ["Three.js", "React", "Motion"]
+    }
+  ],
+  "links": [
+    { "name": "Portfolio", "icon": "web", "url": "https://rajans01github.github.io/3D_PORTFOLIO/" },
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/rajans01github" },
+    { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/-rajan-pandey/" },
+    { "name": "Email", "icon": "gmail", "url": "mailto:rajanpandit0714@gmail.com" }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A",
+      "levels": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B",
+      "levels": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
