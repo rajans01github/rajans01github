@@ -18,12 +18,12 @@
 </p>
 
 <p align="center">
-<img src="cards/stats-light.svg" width="49%" alt="Commits: 931, PRs: 0, Issues: 1, Stars: 7, Repos: 9">
+<img src="cards/stats-light.svg" width="49%" alt="Commits: 932, PRs: 0, Issues: 1, Stars: 7, Repos: 9">
 <img src="cards/languages-light.svg" width="49%" alt="Languages: Java 61%, JavaScript 22%, TypeScript 11%, CSS 5%, Other 1%">
 </p>
 
 <p align="center">
-<img src="cards/streak-light.svg" width="100%" alt="75 contributions in the last year. Current streak: 0 days. Longest streak: 4 days (Jan 4, 2026 - Jan 7, 2026).">
+<img src="cards/streak-light.svg" width="100%" alt="76 contributions in the last year. Current streak: 1 day. Longest streak: 4 days (Jan 4, 2026 - Jan 7, 2026).">
 </p>
 
 <p align="center">

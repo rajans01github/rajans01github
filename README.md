@@ -18,12 +18,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Commits: 931, PRs: 0, Issues: 1, Stars: 7, Repos: 9"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Commits: 932, PRs: 0, Issues: 1, Stars: 7, Repos: 9"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Java 61%, JavaScript 22%, TypeScript 11%, CSS 5%, Other 1%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="75 contributions in the last year. Current streak: 0 days. Longest streak: 4 days (Jan 4, 2026 - Jan 7, 2026)."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="76 contributions in the last year. Current streak: 1 day. Longest streak: 4 days (Jan 4, 2026 - Jan 7, 2026)."></picture>
 </p>
 
 <p align="center">
