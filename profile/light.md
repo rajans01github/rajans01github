@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-<img src="cards/streak-light.svg" width="100%" alt="76 contributions in the last year. Current streak: 1 day. Longest streak: 4 days (Jan 4, 2026 - Jan 7, 2026).">
+<img src="cards/streak-light.svg" width="100%" alt="76 contributions in the last year. Current streak: 0 days. Longest streak: 4 days (Jan 4, 2026 - Jan 7, 2026).">
 </p>
 
 <p align="center">
